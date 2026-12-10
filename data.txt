@@ -1,0 +1,27 @@
+Artificial intelligence (AI) builds computer systems that learn from data, spot patterns, reason, and make decisions without step-by-step instructions for every scenario. Modern AI breaks down into how it learns, its core branches, its capability levels, and its real-world limits.
+
+How AI Learns
+
+• Data collection: Systems gather massive amounts of examples, such as text, images, audio, or numbers.
+• Training and pattern recognition: Algorithms study this data to find hidden relationships and adjust internal math settings.
+• Inference and prediction: A trained model applies those learned patterns to new inputs to answer questions or make predictions.
+
+Core Branches of AI
+
+• Machine learning (ML): Software improves its accuracy on a task as it processes more data over time.
+• Deep learning: A branch of machine learning that uses multi-layered neural networks to handle complex inputs like video and speech.
+• Natural language processing (NLP): Technology that lets machines read, understand, translate, and write human language.
+• Computer vision: Systems that analyze visual data from the world, such as medical scans, factory cameras, or road signs.
+• Generative AI: Models that create brand-new text, images, audio, or code from simple user prompts.
+
+Levels of AI Capability
+
+• Narrow AI (Weak AI): Built for one specific task or closely related tasks, such as playing chess or writing code. Every AI tool in use today falls into this category.
+• Artificial General Intelligence (AGI): A theoretical system that can learn and apply knowledge across any subject at a human level. It does not exist yet and remains an active research goal.
+• Artificial Superintelligence (ASI): A purely hypothetical future intellect that would surpass human intelligence in every field.
+
+Strengths and Limitations
+
+• Speed and scale: AI processes millions of records in seconds, helping spot fraud, analyze medical scans, and summarize long documents.
+• No genuine understanding: AI predicts likely outputs using math and probabilities rather than real human awareness or lived experience.
+• Errors and bias: Models can invent false facts with high confidence or repeat unfair patterns found in their training data.
