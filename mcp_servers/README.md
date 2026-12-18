@@ -29,21 +29,18 @@ Prerequisites
 
 General Setup & Usage
 ---------------------
-1. Install the MCP SDK
-______________________
+**1. Install the MCP SDK**
 Install the official Model Context Protocol Python package in your local Python environment:
 bash
 pip install "mcp[cli]"
 Use code with caution.
 
-2. Register a Server in Claude Desktop
-______________________________________
+**2. Register a Server in Claude Desktop**
 1. Open Claude Desktop and navigate to Settings → Developer (or Extensions) → Edit Config to open the JSON configuration file.
 2. Register your server under the mcpServers section by specifying the full path to your local Python executable and the full path to the target server script.
 3. Save the configuration file and completely restart Claude Desktop so the client discovers and initializes the server.
 
-3. Interact via Prompts
-_______________________
+**3. Interact via Prompts**
 Once the server status shows as Running, start a new conversation in Claude Desktop and issue natural language requests. Claude will automatically select the appropriate tools, ask for execution approval, and return the final response.
 
 Tech Stack
