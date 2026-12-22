@@ -1,0 +1,46 @@
+# app.py
+
+def split_chunks(text):
+    chunk_size = 100
+    overlap = 50
+
+    chunks = []
+    start = 0
+
+    while start < len(text):
+        end = start + chunk_size
+        chunks.append(text[start:end])
+
+        if end >= len(text):
+            break
+
+        start = end - overlap
+
+    return chunks
+
+# apptest.py
+
+from app import split_chunks
+
+def test_chunk_count():
+    text = "A" * 200
+    chunks = split_chunks(text)
+
+    assert len(chunks) == 3
+
+def test_chunk_overlap():
+    text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" * 10
+    chunks = split_chunks(text)
+
+    for i in range(len(chunks) - 1):
+        assert chunks[i][-50:] == chunks[i+1][:50]
+
+def test_chunk_size():
+    text = "A" * 200
+    chunks = split_chunks(text)
+
+    for chunk in chunks:
+        assert len(chunk) <= 100
+
+!pip install -q pytest requests
+!pytest -v apptest.py 
